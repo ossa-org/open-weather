@@ -140,7 +140,8 @@ async fn both_forecasts_tell_of_snow_and_of_the_days_after() {
         );
         let days = days(&hours, &spot.zone).expect("days");
         assert!(days.len() >= 6, "{provider:?} {}", days.len());
-        assert!(days.iter().all(|day| day.low < day.high));
+        assert!(days[0].low <= days[0].high, "one hour can be left of today");
+        assert!(days[1..].iter().all(|day| day.low < day.high));
     }
 }
 
