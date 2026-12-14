@@ -1,5 +1,5 @@
 use jiff::tz::TimeZone;
-use jiff::{Timestamp, ToSpan, Zoned};
+use jiff::{Timestamp, ToSpan, ZonedDateTime};
 use serde_json::{Value, json};
 
 use crate::{LOCKER, PLAIN_LOCKER};
@@ -22,7 +22,7 @@ fn local(seconds_ago: i64) -> String {
 
 fn written(zone: &TimeZone, seconds_ago: i64) -> String {
     let at = Timestamp::now() - seconds_ago.seconds();
-    at.to_zoned(zone.clone())
+    at.to_zoned_datetime(zone.clone())
         .strftime("%Y-%m-%d %H:%M:%S")
         .to_string()
 }
@@ -302,7 +302,7 @@ pub fn met_norway() -> Value {
 }
 
 pub fn synop() -> Value {
-    let now = Zoned::now().with_time_zone(TimeZone::UTC);
+    let now = ZonedDateTime::now().with_time_zone(TimeZone::UTC);
     json!({
         "id_stacji": "12375",
         "stacja": "Warszawa",

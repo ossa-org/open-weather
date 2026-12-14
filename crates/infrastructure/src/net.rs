@@ -84,7 +84,7 @@ fn install_cryptography() {
 /// Reads a time like `2026-12-14 20:00:00` on the clocks of a zone.
 pub fn seconds(text: &str, zone: &TimeZone) -> Option<i64> {
     let local: DateTime = text.parse().ok()?;
-    let at = zone.to_ambiguous_zoned(local).compatible().ok()?;
+    let at = zone.to_ambiguous_zoned_datetime(local).compatible().ok()?;
     Some(at.timestamp().as_second())
 }
 

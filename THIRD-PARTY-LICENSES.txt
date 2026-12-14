@@ -232,13 +232,7 @@ ipnet 2.12.3
 itoa 1.0.19
   MIT OR Apache-2.0
   https://github.com/dtolnay/itoa
-jiff 0.2.46
-  Unlicense OR MIT
-  https://github.com/BurntSushi/jiff
 jiff 1.1.1
-  Unlicense OR MIT
-  https://github.com/BurntSushi/jiff
-jiff-core 0.1.8
   Unlicense OR MIT
   https://github.com/BurntSushi/jiff
 jiff-core 1.1.1
@@ -247,7 +241,7 @@ jiff-core 1.1.1
 jiff-static 1.1.1
   Unlicense OR MIT
   https://github.com/BurntSushi/jiff
-jiff-tzdb 0.1.10
+jiff-tzdb 1.0.0
   Unlicense OR MIT
   https://github.com/BurntSushi/jiff
 lazy_static 1.5.1
@@ -597,7 +591,7 @@ zmij 1.0.23
   https://github.com/dtolnay/zmij
 
 ================================================================================
-aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.1.1, jiff-core 0.1.8, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 0.1.10, memchr 2.8.4
+aho-corasick 1.1.5, byteorder 1.5.1, jiff 1.1.1, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 1.0.0, memchr 2.8.4
 ================================================================================
 
 This project is dual-licensed under the Unlicense and MIT licenses.
@@ -605,7 +599,7 @@ This project is dual-licensed under the Unlicense and MIT licenses.
 You may use this code under the terms of either license.
 
 ================================================================================
-aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.1.1, jiff-core 0.1.8, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 0.1.10, memchr 2.8.4
+aho-corasick 1.1.5, byteorder 1.5.1, jiff 1.1.1, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 1.0.0, memchr 2.8.4
 ================================================================================
 
 The MIT License (MIT)
@@ -631,7 +625,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ================================================================================
-aho-corasick 1.1.5, byteorder 1.5.1, jiff 0.2.46, jiff 1.1.1, jiff-core 0.1.8, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 0.1.10, memchr 2.8.4
+aho-corasick 1.1.5, byteorder 1.5.1, jiff 1.1.1, jiff-core 1.1.1, jiff-static 1.1.1, jiff-tzdb 1.0.0, memchr 2.8.4
 ================================================================================
 
 This is free and unencumbered software released into the public domain.

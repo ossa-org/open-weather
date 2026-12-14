@@ -30,7 +30,7 @@ pub fn days(hours: &[Hour], zone: &str) -> Result<Vec<Day>, DomainError> {
     let mut by_date: BTreeMap<Date, Vec<(i8, &Hour)>> = BTreeMap::new();
     for hour in hours {
         if let Ok(at) = Timestamp::from_second(hour.at) {
-            let local = at.to_zoned(zone.clone());
+            let local = at.to_zoned_datetime(zone.clone());
             let of_day = by_date.entry(local.date()).or_default();
             of_day.push((local.hour(), hour));
         }
