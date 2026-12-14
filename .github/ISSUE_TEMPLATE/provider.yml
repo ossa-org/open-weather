@@ -1,0 +1,33 @@
+name: Provider
+description: Somebody who measures or forecasts in your country
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and country
+      placeholder: DWD, Germany
+    validations:
+      required: true
+  - type: checkboxes
+    id: tells
+    attributes:
+      label: What it tells
+      options:
+        - label: The weather now
+        - label: A forecast
+        - label: The air
+        - label: Warnings
+  - type: input
+    id: documentation
+    attributes:
+      label: Where its data is described
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Terms of use
+      description: A link, and whether it needs an account or a key. One that does cannot be added.
+    validations:
+      required: true
