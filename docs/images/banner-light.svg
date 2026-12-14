@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" font-family="ui-rounded, 'SF Pro Rounded', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <title>Open Weather. The weather, next to the things in your home</title>
+  <desc>The sun, a drop of rain, a thermometer and Open Home connect to the Open Weather mark, a cloud with a round opening.</desc>
+  <style>
+    .home { stroke-dasharray: 1; animation: arrive .9s ease-out both }
+    .light { animation: wake .3s ease-out both }
+    .you { animation: greet .5s ease-out 2.9s both }
+    @keyframes arrive { from { stroke-dashoffset: 1; opacity: 0 } 1% { opacity: 1 } to { stroke-dashoffset: 0; opacity: 1 } }
+    @keyframes wake { from { fill: #A83410 } to { fill: #FFFFFF } }
+    @keyframes greet { from { fill: #A83410; color: #A83410 } to { fill: #2B0B02; color: #2B0B02 } }
+    @media (prefers-reduced-motion: reduce) { .home, .light, .you { animation: none } }
+  </style>
+  <clipPath id="card"><rect width="1200" height="460" rx="24"/></clipPath>
+  <rect width="1200" height="460" rx="24" fill="#FF5C28"/>
+  <g clip-path="url(#card)">
+    <g fill="none" stroke="#2B0B02" stroke-width="8">
+      <path class="home" style="animation-delay:1.7s" pathLength="1" d="M160 192 C160 232 180 250 220 250 C320 250 420 250 545 250"/><path class="home" style="animation-delay:1.7s" pathLength="1" d="M1040 192 C1040 232 1020 250 980 250 C880 250 780 250 655 250"/><path class="home" style="animation-delay:1.9s" pathLength="1" d="M360 192 C360 232 380 250 420 250 C460 250 500 250 545 250"/><path class="home" style="animation-delay:1.9s" pathLength="1" d="M840 192 C840 232 820 250 780 250 C740 250 700 250 655 250"/>
+    </g>
+    <g transform="translate(160 140)" fill="#2B0B02" color="#2B0B02"><circle r="21"/><path d="M0.00 -33.00L0.00 -41.00M23.33 -23.33L28.99 -28.99M33.00 -0.00L41.00 -0.00M23.33 23.33L28.99 28.99M0.00 33.00L0.00 41.00M-23.33 23.33L-28.99 28.99M-33.00 0.00L-41.00 0.00M-23.33 -23.33L-28.99 -28.99" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle class="light" style="animation-delay:2.6s" cy="0" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(360 140)" fill="#2B0B02" color="#2B0B02"><path d="M6.5 -40C18 -23 34 -6 34 12A34 34 0 0 1 -34 12C-34 -6 -18 -23 -6.5 -40C-3.5 -45 3.5 -45 6.5 -40Z"/><circle class="light" style="animation-delay:2.75s" cy="12" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(840 140)" fill="#2B0B02" color="#2B0B02"><path d="M0 -44A14 14 0 0 1 14 -30V3A23 23 0 1 1 -14 3V-30A14 14 0 0 1 0 -44Z"/><path d="M0 -30V10" stroke="#FF5C28" stroke-width="7" stroke-linecap="round"/><circle class="light" style="animation-delay:2.75s" cy="21" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(1040 140)" fill="#2B0B02" color="#2B0B02"><g transform="scale(.4) translate(-120 -120)"><path fill-rule="evenodd" d="M134 16L204 72C214 80 218 88 218 100V200C218 220 208 230 188 230H180V214A60 52 0 0 0 60 214V230H52C32 230 22 220 22 200V100C22 88 26 80 36 72L106 16C115 9 125 9 134 16ZM120 80A31 31 0 1 0 120 142A31 31 0 1 0 120 80Z"/></g><circle class="light" style="animation-delay:2.6s" cy="-3.6" r="7" fill="#FFFFFF"/></g>
+    <g class="you" transform="translate(480 70)" fill="#2B0B02" color="#2B0B02"><path fill-rule="evenodd" d="M66 202A54 54 0 0 1 42.73 99.27A14 14 0 0 0 50.26 90.12A72 72 0 0 1 189.74 90.12A14 14 0 0 0 197.27 99.27A54 54 0 0 1 174 202ZM120 90A33 33 0 1 0 120 156A33 33 0 1 0 120 90Z"/></g>
+  </g>
+  <g transform="translate(364.44 342) scale(0.52)"><g fill="none" stroke="#2B0B02" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0)"><rect width="54" height="64" rx="27"/></g><g transform="translate(82 0)"><rect width="54" height="64" rx="27"/><path d="M0 27V90"/></g><g transform="translate(164 0)"><path d="M0 32H54V27A27 27 0 0 0 0 27V37A27 27 0 0 0 27 64C38 64 46 60 51 53"/></g><g transform="translate(246 0)"><path d="M0 0V64"/><path d="M0 27A27 27 0 0 1 54 27V64"/></g><g transform="translate(364 0)"><path d="M0 0V42A22 22 0 0 0 44 42V0M44 42A22 22 0 0 0 88 42V0"/></g><g transform="translate(480 0)"><path d="M0 32H54V27A27 27 0 0 0 0 27V37A27 27 0 0 0 27 64C38 64 46 60 51 53"/></g><g transform="translate(562 0)"><rect width="54" height="64" rx="27"/><path d="M54 0V64"/></g><g transform="translate(644 0)"><path d="M14 -20V46A18 18 0 0 0 32 64H36M0 0H36"/></g><g transform="translate(708 0)"><path d="M0 -30V64"/><path d="M0 27A27 27 0 0 1 54 27V64"/></g><g transform="translate(790 0)"><path d="M0 32H54V27A27 27 0 0 0 0 27V37A27 27 0 0 0 27 64C38 64 46 60 51 53"/></g><g transform="translate(872 0)"><path d="M0 0V64M0 27A27 27 0 0 1 27 0C31 0 34 1 37 3"/></g></g></g>
+  <text x="600" y="425" font-size="24" font-weight="500" fill="#2B0B02">The weather, next to the things in your home</text>
+</svg>
