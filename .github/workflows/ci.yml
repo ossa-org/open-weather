@@ -34,6 +34,8 @@ jobs:
           save-if: ${{ github.event_name == 'push' }}
           cache-bin: "false"
       - run: cargo fmt --all --check
+      - name: Build the plugin alone, as a release does
+        run: cargo build --locked -p open-weather-plugin
       - run: cargo clippy --locked --workspace --all-targets -- -D warnings
       - run: cargo test --locked --workspace
       - name: Fail when too little is tested

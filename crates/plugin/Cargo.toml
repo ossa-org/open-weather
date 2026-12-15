@@ -13,6 +13,7 @@ open-weather-app.workspace = true
 open-weather-domain.workspace = true
 open-weather-infrastructure.workspace = true
 async-trait.workspace = true
+axum = { version = "0.8", default-features = false, features = ["query"] }
 futures.workspace = true
 serde.workspace = true
 serde_json.workspace = true
