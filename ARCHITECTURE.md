@@ -66,6 +66,8 @@ The portal shows the plugin the sensors of the home that the person allowed. Any
 
 ### What is worked out here
 
+A thing carries the numbers, the sky of this hour, the days to come and the most serious warning as its status, so a program that cannot show the widgets can draw the weather too. The sky means `weather.sky`, one of the words of `Sky`. The days mean `weather.days`, a list of `date`, `low`, `high` and `sky`.
+
 The level of the air follows the European index, and in Poland the Polish one, from the worst of PM2.5 and PM10. The comparison is with the daily norm of the WHO. The advice about airing weighs the air and the temperature. The humidity after airing is what the air outside has once it is warmed to 21 °C. Sunrise and sunset come from the position and the date.
 
 ### Rights

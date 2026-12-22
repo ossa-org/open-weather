@@ -2,7 +2,7 @@
 
 use open_weather_app::{Reading, State};
 use open_weather_domain::{
-    Advice, Air, History, Now, Offer, Outlook, Reason, Scale, Source, Spot, Subject, SunTurn,
+    Advice, Air, History, Hour, Now, Offer, Outlook, Reason, Scale, Source, Spot, Subject, SunTurn,
     Trend, WHO_PM10, WHO_PM25, airing, days, in_force, is_up, next_turn, outlook,
 };
 use serde_json::{Map, Value, json};
@@ -121,14 +121,20 @@ fn advice(one: &Now, air: &Reading<Air>, scale: Scale) -> Value {
     })
 }
 
+/// The parts of the forecast that are not over.
+pub(crate) fn ahead(state: &State, now: i64) -> Vec<Hour> {
+    let all = state.forecast.value.iter().flatten();
+    all.filter(|one| one.at + i64::from(one.hours) * 3600 > now)
+        .copied()
+        .collect()
+}
+
 fn forecast(state: &State, now: i64) -> Value {
     let spot = &state.place.spot;
-    let Some(all) = &state.forecast.value else {
+    if state.forecast.value.is_none() {
         return Value::Null;
-    };
-    let is_ahead = |at: i64, hours: u8| at + i64::from(hours) * 3600 > now;
-    let left = all.iter().filter(|one| is_ahead(one.at, one.hours));
-    let left: Vec<_> = left.copied().collect();
+    }
+    let left = ahead(state, now);
     let hours = left.iter().take(HOURS_SHOWN).map(|one| {
         json!({
             "at": one.at,
