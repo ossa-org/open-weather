@@ -2,7 +2,7 @@
   "protocol": 1,
   "id": "open-weather",
   "name": "Open Weather",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "openHome": "0.1.0",
   "description": "The weather, the air and warnings, from the providers you choose",
   "run": "bin/open-weather-plugin",
